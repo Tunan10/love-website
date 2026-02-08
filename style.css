@@ -28,7 +28,7 @@ body {
   max-width: 600px;
   margin: 20px;
   box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
-  padding: 30px;
+  padding: 30px 30px 0 30px;
 }
 
 .container .tenor-gif-embed {
@@ -50,8 +50,17 @@ body {
 .btn a {
   text-decoration: none;
   color: #111;
-  background: #fff;
-  padding: 10px 25px;
+  background: #ffffff;
+  padding: 10px 60px;
   border-radius: 8px;
+  font-size: 30px;
   box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+}
+.btn a:hover {
+  background: lightpink;
+  transition: 0.5s;
+}
+
+.dev p {
+  font-size: 20px;
 }
